@@ -3,7 +3,7 @@
 **Description:** Adds cords for PBW uniforms.
 
 ### Requirements
-* [Main](/Component:-Main)
+* [Main](../wiki/Component:-Main)
 * PBW (PBW_German_Uniform, PBW_German_Common)
 * ACE (ace_interact_menu)
 
