@@ -3,7 +3,7 @@
 **Description:** Adds animation and actions for exercise.
 
 ### Requirements
-* [Main](/Component:-Main)
+* [Main](../wiki/Component:-Main)
 * ACE (ace_common)
 
 ### CBA Settings/Keybinding Options
