@@ -1,0 +1,41 @@
+# Component: Cords
+
+### General information
+**Author:** PhILoX, Timi007  
+**Description:** Adds cords for PBW uniforms.
+
+### Requirements
+* [Main](/Component:-Main)
+* PBW (PBW_German_Uniform, PBW_German_Common)
+* ACE (ace_interact_menu)
+
+### CBA Settings/Keybinding Options
+* Add cords to ACE interaction menu [Requires mission restart!]
+
+### Functions
+**All relevant information is in the function header**
+- **[mts_cords_fnc_placeCordOnUniform](../blob/release/addons/cords/functions/fnc_placeCordOnUniform.sqf)**
+
+### Texture paths
+```sqf
+//Inf FA/OA Fleck
+_path = "z\mts_enhanced\addons\cords\data\cords\inf\fleck\mts_cords_inf_fleck_fa_co.paa";
+_path = "z\mts_enhanced\addons\cords\data\cords\inf\fleck\mts_cords_inf_fleck_oa_co.paa";
+
+//Inf FA/OA Tropen
+_path = "z\mts_enhanced\addons\cordss\data\cords\inf\tropen\mts_cords_inf_tropen_fa_co.paa";
+_path = "z\mts_enhanced\addons\cords\data\cords\inf\tropen\mts_cords_inf_tropen_oa_co.paa";
+
+//Pz FA/OA Fleck
+_path = "z\mts_enhanced\addons\cords\data\cords\pz\fleck\mts_cords_pz_fleck_co.paa";
+_path = "z\mts_enhanced\addons\cords\data\cords\pz\fleck\mts_cords_pz_fleck_fa_co.paa";
+_path = "z\mts_enhanced\addons\cords\data\cords\pz\fleck\mts_cords_pz_fleck_oa_co.paa";
+
+//Pz FA/OA Tropen
+_path = "z\mts_enhanced\addons\cords\data\cords\pz\tropen\mts_cords_pz_tropen_co.paa";
+_path = "z\mts_enhanced\addons\cords\data\cords\pz\tropen\mts_cords_pz_tropen_fa_co.paa";
+_path = "z\mts_enhanced\addons\cords\data\cords\pz\tropen\mts_cords_pz_tropen_oa_co.paa";
+
+//command for placing texture
+unit setObjectTextureGlobal [2, _path];
+```
