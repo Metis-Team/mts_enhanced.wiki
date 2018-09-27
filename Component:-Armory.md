@@ -3,8 +3,8 @@
 **Description:** Adds a GUI for database saved loadouts and backpacks.
 
 ### Requirements
-* [Main](/Component:-Main)
-* [Database](/Component:-Database)
+* [Main](../wiki/Component:-Main)
+* [Database](../wiki/Component:-Database)
 
 ### Functions
 **All relevant information is in the function header**
