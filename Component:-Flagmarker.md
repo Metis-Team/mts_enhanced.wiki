@@ -3,7 +3,7 @@
 **Description:** Add flags in different colors which are carryable and placable.
 
 ### Requirements
-* [Main](/Component:-Main)
+* [Main](../wiki/Component:-Main)
 * ACE (ace_common, ace_interact_menu, ace_interaction)
 
 ### Functions
