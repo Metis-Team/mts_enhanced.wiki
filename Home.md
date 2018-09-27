@@ -1,19 +1,19 @@
 # Metis Enhanced
 
 ## Components
-* [Armory](/wiki/Component:-Armory)
-* [Common](/wiki/Component:-Common)
-* [Cords](/wiki/Component:-Cords)
-* [CUP Enhancement](/wiki/Component:-CUP-Enhancement)
-* [Database](/wiki/Component:-Database)
-* [Drill](/wiki/Component:-Drill)
-* [Flagmarker](/wiki/Component:-Flagmarker)
-* [Main](/wiki/Component:-Main)
+* [Armory](../Component:-Armory)
+* [Common](../Component:-Common)
+* [Cords](../Component:-Cords)
+* [CUP Enhancement](../Component:-CUP-Enhancement)
+* [Database](../Component:-Database)
+* [Drill](../Component:-Drill)
+* [Flagmarker](../Component:-Flagmarker)
+* [Main](../Component:-Main)
 * [Map](/wiki/Component:-Map)
-* [Markers](/wiki/Component:-Markers)
-* [Nature](/wiki/Component:-Nature)
-* [Whistle](/wiki/Component:-Whistle)
-* [Zeus](/wiki/Component:-Zeus)
+* [Markers](../Component:-Markers)
+* [Nature](../Component:-Nature)
+* [Whistle](../Component:-Whistle)
+* [Zeus](../Component:-Zeus)
 
 ### For Developers
-* [Installation](/wiki/For-Developers:-Installation)
+* [Installation](../For-Developers:-Installation)
