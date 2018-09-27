@@ -3,7 +3,7 @@
 **Description:** Adds actions for the player to place his current map on the ground for others to look into.
 
 ### Requirements
-* [Main](/Component:-Main)
+* [Main](../wiki/Component:-Main)
 * ACE (ace_common, ace_interact_menu)
 
 ### Functions
