@@ -12,7 +12,7 @@
 * Knowledge of target
 
 ### Requirements
-* [Main](/Component:-Main)
+* [Main](../wiki/Component:-Main)
 * Achilles (achilles_modules_f_achilles)
 * ACE (ace_medical, ace_zeus)
 * ACRE (acre_api) [optional]
