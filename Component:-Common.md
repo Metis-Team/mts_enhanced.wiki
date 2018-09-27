@@ -1,5 +1,3 @@
-# Component: Common
-
 ### General information
 **Author:** PhILoX, Timi007  
 **Description:**  
