@@ -3,5 +3,5 @@
 **Description:** Fixes the grid of CUP Maps.
 
 ### Requirements
-* [Main](/Component:-Main)
+* [Main](../wiki/Component:-Main)
 * CUP Terrains (utes, chernarus, CUP_Terrains_Noe)
