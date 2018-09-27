@@ -3,4 +3,4 @@
 **Description:** Adds ArmA vegetation to 3DEN and Zeus.
 
 ### Requirements
-* [Main](/Component:-Main)
+* [Main](../wiki/Component:-Main)
