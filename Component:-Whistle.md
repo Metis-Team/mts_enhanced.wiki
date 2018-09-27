@@ -3,7 +3,7 @@
 **Description:** Adds a FOX 40 whistle.
 
 ### Requirements
-* [Main](/Component:-Main)
+* [Main](../wiki/Component:-Main)
 
 ### CBA Settings/Keybinding Options
 
