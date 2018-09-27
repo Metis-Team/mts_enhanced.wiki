@@ -1,5 +1,3 @@
-# Component: Cords
-
 ### General information
 **Author:** PhILoX, Timi007  
 **Description:** Adds cords for PBW uniforms.
