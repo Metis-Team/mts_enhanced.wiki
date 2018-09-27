@@ -6,7 +6,7 @@ Also adds chat commands for logged in admins.
 Removes all Snakes.
 
 ### Requirements
-* [Main](/Component:-Main)
+* [Main](../wiki/Component:-Main)
 * ACE (ace_common, ace_interact_menu)
 
 ### CBA Settings/Keybinding Options
