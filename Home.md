@@ -16,4 +16,4 @@
 * [Zeus](../wiki/Component:-Zeus)
 
 ### For Developers
-* [Installation](../wiki/For-Developers:-Installation)
+* [Installation & Guidelines](../wiki/For-Developers)
