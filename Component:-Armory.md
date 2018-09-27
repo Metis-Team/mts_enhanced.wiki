@@ -5,8 +5,8 @@
 **Description:** Adds a GUI for database saved loadouts and backpacks.
 
 ### Requirements
-* [L16 Main](/Component:-Main)
-* [L16 Database](/Component:-Database)
+* [MTS Main](/Component:-Main)
+* [MTS Database](/Component:-Database)
 
 ### Functions
 **All relevant information is in the function header**
