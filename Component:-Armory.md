@@ -1,5 +1,3 @@
-# Component: Armory
-
 ### General information
 **Author:** PhILoX  
 **Description:** Adds a GUI for database saved loadouts and backpacks.
