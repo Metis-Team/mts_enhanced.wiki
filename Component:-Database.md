@@ -3,7 +3,7 @@
 **Description:** Provides an API to the extDB3 mod
 
 ### Requirements
-* [Main](/Component:-Main)
+* [Main](../wiki/Component:-Main)
 * extDB3 (only server)
 
 ### Functions
