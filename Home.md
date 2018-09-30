@@ -9,7 +9,7 @@
 * [Drill](../wiki/Component:-Drill)
 * [Flagmarker](../wiki/Component:-Flagmarker)
 * [Main](../wiki/Component:-Main)
-* [Map](/wiki/Component:-Map)
+* [Map](../wiki/Component:-Map)
 * [Markers](../wiki/Component:-Markers)
 * [Nature](../wiki/Component:-Nature)
 * [Whistle](../wiki/Component:-Whistle)
