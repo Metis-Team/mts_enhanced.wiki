@@ -10,7 +10,6 @@
 * [Flagmarker](../wiki/Component:-Flagmarker)
 * [Main](../wiki/Component:-Main)
 * [Map](../wiki/Component:-Map)
-* [Markers](../wiki/Component:-Markers)
 * [Nature](../wiki/Component:-Nature)
 * [Whistle](../wiki/Component:-Whistle)
 * [Zeus](../wiki/Component:-Zeus)
