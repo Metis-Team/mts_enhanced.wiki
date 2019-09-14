@@ -9,6 +9,7 @@
 
 ### CBA Settings/Keybinding Options
 * Add cords to ACE interaction menu [Requires mission restart!]
+* List of player UIDs who are allowed to use the major rank. Format: ["01234","56789"] (No Spaces between commas!)
 
 ### Functions
 **All relevant information is in the function header**
