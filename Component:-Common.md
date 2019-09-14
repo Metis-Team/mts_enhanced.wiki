@@ -3,7 +3,6 @@
 **Description:**  
 Adds general functions including grasscutter and PBW ACE arsenal fix.  
 Also adds chat commands for logged in admins.  
-Removes all Snakes.
 
 ### Requirements
 * [Main](../wiki/Component:-Main)
