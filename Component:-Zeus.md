@@ -3,7 +3,6 @@
 **Description:** Adds modules to zeus.
 
 #### Modules
-* ACRE spectator mode
 * Artillery strike
 * Track projectiles
 * Unflip Vehicle
@@ -15,7 +14,6 @@
 * [Main](../wiki/Component:-Main)
 * Achilles (achilles_modules_f_achilles)
 * ACE (ace_medical, ace_zeus)
-* ACRE (acre_api) [optional]
 
 ### CBA Settings/Keybinding Options
 * Enable ACE unconsciousness icon (Default: Disabled)
