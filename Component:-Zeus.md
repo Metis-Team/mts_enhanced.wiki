@@ -20,7 +20,6 @@
 
 | Action                                     | Default Keybind |
 |--------------------------------------------|-----------------|
-| Switch ACRE Spectator Mode                 | U               |
 | Switch unit's stance to standing           | 1               |
 | Switch unit's stance to crouch             | 2               |
 | Switch unit's stance to prone              | 3               |
