@@ -4,7 +4,6 @@
 
 #### Modules
 * Artillery strike
-* Track projectiles
 * Unflip Vehicle
 * Reveal Target
 * Forget Target
@@ -12,7 +11,7 @@
 
 ### Requirements
 * [Main](../wiki/Component:-Main)
-* Achilles (achilles_modules_f_achilles)
+* ZEN (zen_custom_modules, zen_dialog, zen_common)
 * ACE (ace_medical, ace_zeus)
 
 ### CBA Settings/Keybinding Options
