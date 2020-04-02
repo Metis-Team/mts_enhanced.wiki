@@ -4,7 +4,6 @@
 * [Armory](../wiki/Component:-Armory)
 * [Common](../wiki/Component:-Common)
 * [Cords](../wiki/Component:-Cords)
-* [CUP Enhancement](../wiki/Component:-CUP-Enhancement)
 * [Database](../wiki/Component:-Database)
 * [Drill](../wiki/Component:-Drill)
 * [Flagmarker](../wiki/Component:-Flagmarker)
