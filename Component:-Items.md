@@ -8,6 +8,6 @@
 
 ### Functions
 **All relevant information is in the function header**
-- **[mts_flagmarker_fnc_carryFlag](../blob/release/addons/flagmarker/functions/fnc_carryFlag.sqf)**
-- **[mts_flagmarker_fnc_placeItem](../blob/release/addons/flagmarker/functions/fnc_placeItem.sqf)**
-- **[mts_flagmarker_fnc_pickupItem](../blob/release/addons/flagmarker/functions/fnc_pickupItem.sqf)**
+- **[mts_flagmarker_fnc_carryFlag](../blob/release/addons/items/functions/fnc_carryFlag.sqf)**
+- **[mts_flagmarker_fnc_placeItem](../blob/release/addons/items/functions/fnc_placeItem.sqf)**
+- **[mts_flagmarker_fnc_pickupItem](../blob/release/addons/items/functions/fnc_pickupItem.sqf)**
