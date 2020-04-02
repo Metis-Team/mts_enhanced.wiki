@@ -6,7 +6,7 @@
 * [Cords](../wiki/Component:-Cords)
 * [Database](../wiki/Component:-Database)
 * [Drill](../wiki/Component:-Drill)
-* [Flagmarker](../wiki/Component:-Flagmarker)
+* [Items](../wiki/Component:-Items)
 * [Main](../wiki/Component:-Main)
 * [Map](../wiki/Component:-Map)
 * [Whistle](../wiki/Component:-Whistle)
