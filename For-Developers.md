@@ -147,7 +147,7 @@ If you need to add/remove files, then you'll need to run `build.py` again while 
 I. For building the mod:  
 PboProject
 ```
-python make.py version force release
+py make.py version force release
 ```
 HEMTT
 ```
