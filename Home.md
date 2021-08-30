@@ -6,9 +6,11 @@
 * [Cords](../wiki/Component:-Cords)
 * [Database](../wiki/Component:-Database)
 * [Drill](../wiki/Component:-Drill)
+* [Engineer](../wiki/Component:-Engineer)
 * [Items](../wiki/Component:-Items)
 * [Main](../wiki/Component:-Main)
 * [Map](../wiki/Component:-Map)
+* [Remove Snakes](../wiki/Component:-Remove-Snakes)
 * [Whistle](../wiki/Component:-Whistle)
 * [Zeus](../wiki/Component:-Zeus)
 
