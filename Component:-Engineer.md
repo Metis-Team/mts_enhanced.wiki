@@ -1,6 +1,6 @@
 ### General information
-**Author:** Timi007, Mishkar
-**Description:** Adds equipment for engineers like a Mine Clearing Line Charge (MICLIC).
+**Author:** Timi007, Mishkar  
+**Description:** Adds equipment for engineers like a Mine Clearing Line Charge (MICLIC).  
 
 ### Requirements
 * [Main](../wiki/Component:-Main)
