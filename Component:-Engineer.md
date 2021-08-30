@@ -15,4 +15,4 @@
 - **[mts_items_fnc_igniteMiclic](../blob/release/addons/engineer/functions/fnc_igniteMiclic.sqf)**
 
 ### Additional Information
-The MICLIC has a clearing distance of 75 meters. After igniting, the rocket will takeoff after a 45 second delay.
+The MICLIC has a clearing distance of 75 meters. After ignition, the rocket will takeoff after a 45 second delay.
