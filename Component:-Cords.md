@@ -1,10 +1,11 @@
 ### General information
 **Author:** PhILoX, Timi007  
-**Description:** Adds cords for PBW uniforms.
+**Description:** Adds cords for PBW uniforms if PBW is loaded.
 
 ### Requirements
 * [Main](../wiki/Component:-Main)
-* PBW (PBW_German_Uniform, PBW_German_Common)
+* [Common](../wiki/Component:-Common)
+* PBW (optional)
 * ACE (ace_interact_menu)
 
 ### CBA Settings/Keybinding Options
