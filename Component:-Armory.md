@@ -1,6 +1,6 @@
 ### General information
 **Author:** PhILoX  
-**Description:** Adds a GUI for database saved loadouts and backpacks.
+**Description:** Adds a GUI for database saved loadouts and backpacks. Does nothing if server hasn't loaded extdb3 (see: [Database](../wiki/Component:-Database)).
 
 ### Requirements
 * [Main](../wiki/Component:-Main)
