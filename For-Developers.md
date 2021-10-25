@@ -135,21 +135,9 @@ If you need to add/remove files, then you'll need to run `build.py` again while 
 
 # Steps before release:
 1. Merge all wanted Pull-Requests into Master branch
-2. Merge Master branch into Release branch
-3. Commit/bump up version number in Release branch
-4. Build Mod (look up I.)
-5. Cherry-pick commit (3.) to Master branch
-6. Push your local Master and Release branch 
-7. Create Release based on Release branch
-    1. Titel: Version 1.x.x
-    2. Tag: v1.x.x.buildDate
+2. Commit/bump up version number in Master branch (don't forget version in README!)
+3. Merge Master branch into Release branch
+4. Push your local Master and Release branch (this will start the release Action!)
+5. Verify release draft and publish it (wait for Action to finish)
 
-I. For building the mod:  
-PboProject
-```
-py make.py version force release
-```
-HEMTT
-```
-.\hemtt.exe build --release --time -f
-```
+If the Action fails because of a validation error, this means that a release draft already exists with the same version. Just delete the draft and restart the action.
