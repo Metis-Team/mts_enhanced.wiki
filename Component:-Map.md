@@ -8,5 +8,6 @@
 
 ### Functions
 **All relevant information is in the function header**
-- **[mts_map_fnc_mapActionsMenu](../blob/release/addons/map/functions/fnc_mapActionMenu.sqf)**
+- **[mts_map_fnc_addOpenMapAction](../blob/release/addons/map/functions/fnc_addOpenMapAction.sqf)**
+- **[mts_map_fnc_addPickupMapAction](../blob/release/addons/map/functions/fnc_addPickupMapAction.sqf)**
 - **[mts_map_fnc_placeMapOnVehicle](../blob/release/addons/map/functions/fnc_placeMapOnVehicle.sqf)**
