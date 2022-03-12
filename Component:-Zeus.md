@@ -15,7 +15,12 @@
 * ACE (ace_medical, ace_zeus)
 
 ### CBA Settings/Keybinding Options
-* Enable ACE unconsciousness icon (Default: Disabled)
+
+#### Settings
+* Show unconscious players in Zeus
+* Show 3DEN comments in Zeus
+
+#### Keybinds
 
 | Action                                     | Default Keybind |
 |--------------------------------------------|-----------------|
