@@ -65,6 +65,7 @@ If you want the release build to be optimized you will need following requiremen
 - P-drive
 - [Python 3.x](https://www.python.org/downloads/)
 - [ArmaScriptCompiler](https://github.com/dedmen/ArmaScriptCompiler) (included if `setup.bat` was used)
+
 To create the required links for ArmaScriptCompiler execute `setup.py` in the `tools` folder.  
 If that fails, you can create the links manually. First, create `z` folder in your P-drive. Then run the following command as admin, replacing the text in brackets with the appropriate paths:
 ```cmd
