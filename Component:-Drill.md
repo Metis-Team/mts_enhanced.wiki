@@ -7,7 +7,7 @@
 * ACE (ace_common)
 
 ### CBA Settings/Keybinding Options
-* Option to turn on/off UI [Live updating]
+* Option to turn on/off UI showing current stance [Live updating]
 
 | Action      | Default Keybind |
 |-------------|-----------------|
