@@ -1,7 +1,7 @@
 ### General information
 **Author:** PhILoX, Timi007  
 **Description:**  
-Adds general functions including grasscutter and PBW ACE arsenal fix.  
+Adds general functions including grass cutter and PBW ACE arsenal fix.  
 Also adds chat commands for logged in admins.  
 
 ### Requirements
@@ -34,7 +34,7 @@ Also adds chat commands for logged in admins.
 | #medic *nickName*                 | #medic Timi007                | Promotes someone else to medic                                                                                                                   |
 | #repair                           |                               | Repairs vehicle in front of player ([cursorObject](https://community.bistudio.com/wiki/cursorObject)) or the vehicle the player is currently in. |
 | #teleport *nickName*              | #teleport Timi007             | Teleports you to the given player                                                                                                                |
-| #teleport *nickName*~*nickNameTo* | #teleport Timi007~PhILoX      | Teleports nickNameA to nichNameB                                                                                                                 |
+| #teleport *nickName*~*nickNameTo* | #teleport Timi007~PhILoX      | Teleports nickNameA to nickNameB                                                                                                                 |
 | #zeus                             | #zeus                         | Promote yourself to zeus                                                                                                                         |
 | #zeus getName                     | #zeus getName                 | Promotes the player in front of you to a zeus ([cursorObject](https://community.bistudio.com/wiki/cursorObject))                                 |
 | #zeus *nickName*                  | #zeus Timi007                 | Promotes someone else to zeus                                                                                                                    |
