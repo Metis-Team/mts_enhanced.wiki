@@ -1,11 +1,12 @@
 ### General information
 **Author:** PhILoX, Timi007  
-**Description:** Adds cords for PBW uniforms if PBW is loaded.
+**Description:** 
+Adds cords for PBW uniforms (BW Kleiderkammer) if PBW is loaded. Also adds the major rank.
 
 ### Requirements
 * [Main](../wiki/Component:-Main)
 * [Common](../wiki/Component:-Common)
-* PBW (optional)
+* [PBW](https://steamcommunity.com/sharedfiles/filedetails/?id=835394852) (optional)
 * ACE (ace_interact_menu)
 
 ### CBA Settings/Keybinding Options
