@@ -1,6 +1,6 @@
 ### General information
 **Author:** PhILoX  
-**Description:** Provides an API to the extDB3 mod
+**Description:** Provides an API to the extDB3 mod. Is required by [Armory](../wiki/Component:-Armory).
 
 ### Requirements
 * [Main](../wiki/Component:-Main)
