@@ -8,6 +8,7 @@
 * Reveal Target
 * Forget Target
 * Knowledge of target
+* Measure distance
 
 ### Requirements
 * [Main](../wiki/Component:-Main)
