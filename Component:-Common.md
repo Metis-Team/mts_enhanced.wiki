@@ -1,7 +1,7 @@
 ### General information
 **Author:** PhILoX, Timi007  
 **Description:**  
-Adds general functions including grass cutter and PBW ACE arsenal fix.  
+Adds general functions including grass/bush cutter and PBW ACE arsenal fix.  
 Also adds chat commands for logged in admins.  
 
 ### Requirements
@@ -11,6 +11,9 @@ Also adds chat commands for logged in admins.
 ### CBA Settings/Keybinding Options
 * Add grass cutter to ACE interaction menu [Requires mission restart!]
 * Change size of the grass cutter [live-updating]
+* Time it takes in seconds to remove grass [live-updating]
+* Add bush cutter to ACE interaction menu [Requires mission restart!]
+* Time it takes in seconds to remove a bush [live-updating]
 
 ### Admin chat commands
 
