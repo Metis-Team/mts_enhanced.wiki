@@ -8,6 +8,7 @@
 * [Database](../wiki/Component:-Database)
 * [Drill](../wiki/Component:-Drill)
 * [Engineer](../wiki/Component:-Engineer)
+* [Flags](../wiki/Component:-Flags)
 * [Items](../wiki/Component:-Items)
 * [Main](../wiki/Component:-Main)
 * [Map](../wiki/Component:-Map)
