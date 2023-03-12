@@ -1,5 +1,5 @@
 ### General information
-**Author:** Timi007, Dan
+**Author:** Timi007, Dan  
 **Description:** Flags with various colors which can be placed or carried by players.
 
 ### Requirements
