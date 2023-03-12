@@ -4,6 +4,7 @@
 * [Armory](../wiki/Component:-Armory)
 * [Common](../wiki/Component:-Common)
 * [Cords](../wiki/Component:-Cords)
+* [Cutter](../wiki/Component:-Cutter)
 * [Database](../wiki/Component:-Database)
 * [Drill](../wiki/Component:-Drill)
 * [Engineer](../wiki/Component:-Engineer)
