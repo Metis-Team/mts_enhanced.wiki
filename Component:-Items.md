@@ -1,5 +1,5 @@
 ### General information
-**Author:** Timi007, Dan  
+**Author:** Timi007  
 **Description:** Add markers/signs which placable.
 
 ### Requirements
