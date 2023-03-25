@@ -25,10 +25,10 @@ By default these items can be used:
 Mods can add additional items by setting the property `mts_cutter_canCutBushes = 1` in the `CfgWeapons` config of the item. E.g.
 ```cpp
 class CfgWeapons {
-  class MyBaseItem;
-  class MyItem: MyBaseItem {
-    mts_cutter_canCutBushes = 1;
-  };
+    class MyBaseItem;
+    class MyItem: MyBaseItem {
+        mts_cutter_canCutBushes = 1;
+    };
 };
 ```
 
