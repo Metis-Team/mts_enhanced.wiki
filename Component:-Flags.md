@@ -7,7 +7,7 @@
 * ACE (ace_common, ace_interact_menu, ace_interaction)
 
 ### CBA Settings/Keybinding Options
-- Enable ability to place flags [live-updating]
+- Allow placing flags [live-updating]
 - Allow carrying flags [live-updating]
 
 ### Classnames
