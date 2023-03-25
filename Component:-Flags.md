@@ -6,6 +6,10 @@
 * [Main](../wiki/Component:-Main)
 * ACE (ace_common, ace_interact_menu, ace_interaction)
 
+### CBA Settings/Keybinding Options
+- Enable ability to place flags [live-updating]
+- Allow carrying flags [live-updating]
+
 ### Classnames
 
 - `mts_flags_white`
