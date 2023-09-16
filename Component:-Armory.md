@@ -51,7 +51,7 @@ private _actionOpenArmory = [
 - **[mts_armory_fnc_equipBackpack](../blob/release/addons/armory/functions/fnc_equipBackpack.sqf)**  
 
 ### Info
-The extDB3 connection will only be established on dedicated servers. If you want to test on your machine, you need to check the CBA setting "DEBUG: Allow Player database connection"
+The extDB3 connection will only be established on dedicated servers. If you want to test it on your machine, you need to check the CBA setting "DEBUG: Allow Player database connection"
 
 ### Images
 <p align="center">
