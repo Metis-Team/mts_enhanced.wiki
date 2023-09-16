@@ -5,22 +5,52 @@
 ### Requirements
 * [Main](../wiki/Component:-Main)
 * [Database](../wiki/Component:-Database)
+* ACE (interact_menu) (optional)
 
 ### Installation
 * Create a MySQL database on the server with this SQL script: [Armory Database](../blob/release/extras/armory/armory_15_03_2018.sql)
-* Install extdb3 ([Installation](https://github.com/SteezCram/extDB3/wiki)) on your server and save the following extdb3 custom ini file into the sql_custom folder of extdb3: [armory.ini](../blob/release/extras/extDB3/sql_custom/armory.ini)
-* Use the example function and change it to your needs
+* Install extdb3 ([Installation](https://github.com/SteezCram/extDB3/wiki)) on your server and save the following extdb3 custom ini file into the sql_custom folder of extdb3: [armory.ini](../blob/release/extras/extDB3/sql_custom/armory.ini)  
+The following setting in extdb3-conf.ini is advised: Allow Reset = true  
+(This is only needed if you load multiple missions or swtich missions in one server session.)
+* Start the game and check the RPT if the database connection was succesfull  
+`[MTS] (database) INFO: Connected to database 'armory'`  
+`[MTS] (database) INFO: Protocol 'armory.ini' loaded`
+* Create your first equipment category (check the [function header](../blob/release/addons/armory/functions/fnc_equipBackpack.sqf) for more information of the parameters)
+```sqf  
+["enhanced", ["00000000000000000"]] call mts_armory_fnc_createEquipment;
+``` 
+* Use the example action on an object and change it to your needs  
+
+Vanilla:  
+```sqf  
+this addAction ["Equipment: enhanced",{["enhanced", _this select 0] call mts_armory_fnc_openArmory}, nil, 1.5, true, true, "", "true", 5];
+``` 
+ACE3:
+```sqf  
+private _actionOpenArmory = [
+    "ace_interact_openArmory",
+    "Equipment: enhanced",
+    "",
+    {
+        params ["_object", "", "_params"];
+        _params params ["_equipmentName"];
+        [_equipmentName, _object] call mts_armory_fnc_openArmory;
+    },
+    {true},
+    {},
+    ["enhanced"]
+] call ace_interact_menu_fnc_createAction;
+[this, 0, ["ACE_MainActions"], _actionOpenArmory] call ace_interact_menu_fnc_addActionToObject;
+``` 
 
 ### Functions
 **All relevant information is in the function header**
+- **[mts_armory_fnc_createEquipment](../blob/release/addons/armory/functions/fnc_createEquipment.sqf)**
 - **[mts_armory_fnc_openArmory](../blob/release/addons/armory/functions/fnc_openArmory.sqf)**  
 - **[mts_armory_fnc_equipLoadout](../blob/release/addons/armory/functions/fnc_equipLoadout.sqf)**  
 - **[mts_armory_fnc_equipBackpack](../blob/release/addons/armory/functions/fnc_equipBackpack.sqf)**  
 
-Example action to open an armory:  
-```sqf  
-this addAction ["Equipment: Flecktarn",{["FschJg Flecktarn", _this select 0] call mts_armory_fnc_openArmory}, nil, 1.5, true, true, "", "true", 5];
-``` 
+
 
 ### Images
 <p align="center">
