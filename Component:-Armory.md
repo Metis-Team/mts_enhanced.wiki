@@ -5,7 +5,7 @@
 ### Requirements
 * [Main](../wiki/Component:-Main)
 * [Database](../wiki/Component:-Database)
-* ACE (interact_menu) (optional)
+* [ACE3](https://github.com/acemod/ACE3/releases/latest) (interact_menu) (optional)
 
 ### Installation
 * Create a MySQL database on the server with this SQL script: [Armory Database](../blob/release/extras/armory/armory_15_03_2018.sql)
@@ -50,7 +50,8 @@ private _actionOpenArmory = [
 - **[mts_armory_fnc_equipLoadout](../blob/release/addons/armory/functions/fnc_equipLoadout.sqf)**  
 - **[mts_armory_fnc_equipBackpack](../blob/release/addons/armory/functions/fnc_equipBackpack.sqf)**  
 
-
+### Info
+The extDB3 connection will only be established on dedicated servers. If you want to test on your machine, you need to check the CBA setting "DEBUG: Allow Player database connection"
 
 ### Images
 <p align="center">
