@@ -11,7 +11,7 @@
 * Create a MySQL database on the server with this SQL script: [Armory Database](../blob/release/extras/armory/armory_15_03_2018.sql)
 * Install extdb3 ([Installation](https://github.com/SteezCram/extDB3/wiki)) on your server and save the following extdb3 custom ini file into the sql_custom folder of extdb3: [armory.ini](../blob/release/extras/extDB3/sql_custom/armory.ini)  
 The following setting in extdb3-conf.ini is advised: Allow Reset = true  
-(This is only needed if you load multiple missions or swtich missions in one server session.)
+(This is only needed if you restart or swtich missions in one server session.)
 * Start the game and check the RPT if the database connection was succesfull  
 `[MTS] (database) INFO: Connected to database 'armory'`  
 `[MTS] (database) INFO: Protocol 'armory.ini' loaded`
