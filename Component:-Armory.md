@@ -8,13 +8,15 @@
 * [ACE3](https://github.com/acemod/ACE3/releases/latest) (interact_menu) (optional)
 
 ### Installation
-* Create a MySQL database on the server with this SQL script: [Armory Database](../blob/release/extras/armory/armory_15_03_2018.sql)
+* Create a MySQL/Maria database on the server and run this SQL script: [Armory Database](../blob/release/extras/armory/armory_15_03_2018.sql)
 * Install extdb3 ([Installation](https://github.com/SteezCram/extDB3/wiki)) on your server and save the following extdb3 custom ini file into the sql_custom folder of extdb3: [armory.ini](../blob/release/extras/extDB3/sql_custom/armory.ini)  
 The following setting in extdb3-conf.ini is advised: Allow Reset = true  
-(This is only needed if you restart or swtich missions in one server session.)
-* Start the game and check the RPT if the database connection was succesfull  
-`[MTS] (database) INFO: Connected to database 'armory'`  
-`[MTS] (database) INFO: Protocol 'armory.ini' loaded`
+(This is only needed if you restart or switch missions in one server session.)
+* Start the game and check if the RPT has following lines signaling that the database connection was succesful:  
+  ```log
+  [MTS] (database) INFO: Connected to database 'armory'  
+  [MTS] (database) INFO: Protocol 'armory.ini' loaded
+  ```
 * Create your first equipment category (check the [function header](../blob/release/addons/armory/functions/fnc_equipBackpack.sqf) for more information of the parameters)
 ```sqf  
 ["enhanced", ["00000000000000000"]] call mts_armory_fnc_createEquipment;
@@ -23,7 +25,7 @@ The following setting in extdb3-conf.ini is advised: Allow Reset = true
 
 Vanilla:  
 ```sqf  
-this addAction ["Equipment: enhanced",{["enhanced", _this select 0] call mts_armory_fnc_openArmory}, nil, 1.5, true, true, "", "true", 5];
+this addAction ["Equipment: enhanced", {["enhanced", _this select 0] call mts_armory_fnc_openArmory}, nil, 1.5, true, true, "", "true", 5];
 ``` 
 ACE3:
 ```sqf  
