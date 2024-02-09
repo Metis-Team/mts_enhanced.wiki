@@ -40,4 +40,4 @@ class CfgWeapons
 ```
 
 > [!NOTE]
-> The item does not need to inherit `mts_flags_white`. In this example we did it out of convenience.
+> The item does not need to inherit from `mts_flags_white`. In this example we did it out of convenience.
