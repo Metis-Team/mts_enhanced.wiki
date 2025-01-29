@@ -36,11 +36,3 @@
 | Enable unit's movement                     | 7               |
 | Disable unit's movement and alignment      | SHIFT + 6       |
 | Enable unit's movement and alignment       | SHIFT + 7       |
-
-### Functions
-**All relevant information is in the function header**
-- **[mts_zeus_fnc_execArtyStrike](../blob/release/addons/zeus/functions/fnc_execArtyStrike.sqf)**  
-- **[mts_zeus_fnc_artyFireMissionHE](../blob/release/addons/zeus/functions/fnc_artyFireMissionHE.sqf)**  
-- **[mts_zeus_fnc_artyFireMissionSMOKE](../blob/release/addons/zeus/functions/fnc_artyFireMissionSMOKE.sqf)**  
-- **[mts_zeus_fnc_artyFireMissionILLUM](../blob/release/addons/zeus/functions/fnc_artyFireMissionILLUM.sqf)**  
-- **[mts_zeus_fnc_artyAirburst](../blob/release/addons/zeus/functions/fnc_artyAirburst.sqf)**  
