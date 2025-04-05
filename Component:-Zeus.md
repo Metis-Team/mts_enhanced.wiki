@@ -9,17 +9,20 @@
 * Forget Target
 * Knowledge of target
 * Measure distance (Context menu only)
+* Suicide drone
 
 ### Requirements
 * [Main](../wiki/Component:-Main)
-* ZEN (zen_custom_modules, zen_dialog, zen_common)
-* ACE (ace_medical, ace_zeus)
+* ZEN (zen_custom_modules, zen_dialog, zen_common, zen_context_menu, zen_modules)
+* ACE (ace_zeus)
 
 ### CBA Settings/Keybinding Options
 
 #### Settings
 * Show unconscious players in Zeus
+* Icon color for unconscious players
 * Show 3DEN comments in Zeus
+* 3DEN comments color
 
 #### Keybinds
 
