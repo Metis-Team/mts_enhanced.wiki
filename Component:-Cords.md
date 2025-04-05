@@ -5,13 +5,12 @@ Adds cords for PBW uniforms (BW Kleiderkammer) if PBW is loaded. Also adds the m
 
 ### Requirements
 * [Main](../wiki/Component:-Main)
-* [Common](../wiki/Component:-Common)
 * [PBW](https://steamcommunity.com/sharedfiles/filedetails/?id=835394852) (optional)
-* ACE (ace_interact_menu)
+* ACE (ace_common, ace_interact_menu)
 
 ### CBA Settings/Keybinding Options
-* Add cords to ACE interaction menu [Requires mission restart!]
-* List of player UIDs who are allowed to use the major rank. Format: ["01234","56789"] (No Spaces between commas!)
+* Add cords to ACE interaction menu
+* List of player UIDs who are allowed to use the major rank. Format: ["01234","56789"] (No Spaces between commas!) [Requires mission restart!]
 
 ### Functions
 **All relevant information is in the function header**
