@@ -44,11 +44,11 @@ Adds chat commands.
 
 #### Misc
 
-| Command                            | Example                  | Description                                                                   |
-| ---------------------------------- | ------------------------ | ----------------------------------------------------------------------------- |
-| #repair                            |                          | Repairs the vehicle in front of the player or the vehicle the player is currently in. |
-| #teleport *nickName*               | #teleport Timi007        | Teleports you to the given player.                                            |
-| #teleport *nickName*~*nickNameTo*  | #teleport Timi007~PhILoX | Teleports *nickNameA* to *nickNameB*.                                         |
-| #zeus                              | #zeus                    | Promote yourself to Zeus.                                                     |
-| #zeus [getName&#124;-&#124;cursor] | #zeus cursor             | Promote the player in front of you to Zeus.                                  |
-| #zeus *nickName*                   | #zeus Timi007            | Promote the player with the given name to Zeus.                              |
+| Command                            | Example                  | Description                                                                           |
+| ---------------------------------- | ------------------------ | ------------------------------------------------------------------------------------- |
+| #repair                            | #repair                  | Repairs the vehicle in front of the player or the vehicle the player is currently in. |
+| #teleport *nickName*               | #teleport Timi007        | Teleports you to the given player.                                                    |
+| #teleport *nickName*~*nickNameTo*  | #teleport Timi007~PhILoX | Teleports *nickNameA* to *nickNameB*.                                                 |
+| #zeus                              | #zeus                    | Promote yourself to Zeus.                                                             |
+| #zeus [getName&#124;-&#124;cursor] | #zeus cursor             | Promote the player in front of you to Zeus.                                           |
+| #zeus *nickName*                   | #zeus Timi007            | Promote the player with the given name to Zeus.                                       |
