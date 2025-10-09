@@ -46,7 +46,7 @@ Adds chat commands.
 
 | Command                            | Example                  | Description                                                                   |
 | ---------------------------------- | ------------------------ | ----------------------------------------------------------------------------- |
-| #repair                            |                          | Repairs vehicle in front of player or the vehicle the player is currently in. |
+| #repair                            |                          | Repairs the vehicle in front of the player or the vehicle the player is currently in. |
 | #teleport *nickName*               | #teleport Timi007        | Teleports you to the given player.                                            |
 | #teleport *nickName*~*nickNameTo*  | #teleport Timi007~PhILoX | Teleports *nickNameA* to *nickNameB*.                                         |
 | #zeus                              | #zeus                    | Promote yourself to Zeus.                                                     |
