@@ -50,5 +50,5 @@ Adds chat commands.
 | #teleport *nickName*               | #teleport Timi007        | Teleports you to the given player.                                            |
 | #teleport *nickName*~*nickNameTo*  | #teleport Timi007~PhILoX | Teleports *nickNameA* to *nickNameB*.                                         |
 | #zeus                              | #zeus                    | Promote yourself to Zeus.                                                     |
-| #zeus [getName&#124;-&#124;cursor] | #zeus cursor             | Promotes the player in front of you to Zeus.                                  |
-| #zeus *nickName*                   | #zeus Timi007            | Promotes the player with the given name to Zeus.                              |
+| #zeus [getName&#124;-&#124;cursor] | #zeus cursor             | Promote the player in front of you to Zeus.                                  |
+| #zeus *nickName*                   | #zeus Timi007            | Promote the player with the given name to Zeus.                              |
