@@ -2,6 +2,7 @@
 
 ## Components
 * [Armory](../wiki/Component:-Armory)
+* [Chat Commands](../wiki/Component:-Chat-Commands)
 * [Common](../wiki/Component:-Common)
 * [Cords](../wiki/Component:-Cords)
 * [Cutter](../wiki/Component:-Cutter)
